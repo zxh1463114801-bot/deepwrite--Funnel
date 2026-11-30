@@ -1,0 +1,14 @@
+{
+  "name": "deepwrite-funnel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Connect Gemini web Tasks to local DeepWrite MCP through Tailscale Funnel on Windows",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test bridge/*.test.cjs scripts/*.test.cjs",
+    "check": "node scripts/check.cjs",
+    "verify": "node scripts/verify.cjs",
+    "trace": "node scripts/trace-summary.cjs"
+  }
+}

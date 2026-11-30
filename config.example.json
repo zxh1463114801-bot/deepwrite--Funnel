@@ -1,0 +1,11 @@
+{
+  "publicUrl": "https://deepwrite-gemini.example-tailnet.ts.net",
+  "port": 18747,
+  "deepwriteExe": "D:\\Apps\\DeepWrite\\DeepWrite.exe",
+  "clientId": "GENERATED_BY_CONFIGURE",
+  "clientSecret": "GENERATED_BY_CONFIGURE",
+  "approvalKey": "GENERATED_BY_CONFIGURE",
+  "staticAccessToken": "GENERATED_BY_CONFIGURE",
+  "sessionStateFile": "ABSOLUTE_RUNTIME_PATH/session-state/sessions.private.json",
+  "transportTraceFile": "ABSOLUTE_RUNTIME_PATH/transport-trace.jsonl"
+}
